@@ -32,6 +32,7 @@ Exceptions:
   The connections to cut will be clearly visible.
   Export the graph to SVG and use Inkscape to highlight the connections
   and see connected components. Hardcode components' names to get the result.
+* Y2026 D06: Incomplete. Only prints target's candidate coordinates for part 2.
 
 ### Run
 Either
